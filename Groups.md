@@ -1,0 +1,60 @@
+# Groups
+
+A group puts up to 6 sessions side by side in one window, and lets them message each other. For example, one session researches while another builds.
+
+## Making a group
+
+Click **+** next to **Groups** in the sidebar (or **+ New group** on a project's page).
+
+- **Group name**, and an optional **Project**.
+- **Sessions**: add up to 6. Each one gets a **role** (like Research or Build). The role is the name the others use to reach it, so two sessions in one group can not share a role.
+- For each session, start a new one in a project or recent folder, or take a session that already runs in the app.
+
+A session is in one group at a time. Adding it to a new group takes it out of the old one.
+
+## Layouts
+
+A group opens all its sessions in one window:
+
+- **Side by side**, **Stacked** or **Grid**.
+- Drag a pane's title bar onto another pane to swap them.
+- Drag the gap between two panes to resize them.
+- **⤢** opens one session full size.
+
+The layout is saved. On a phone a group is a list with an **Open** button for each session.
+
+## Messages between sessions
+
+Sessions started in the app get a small built-in MCP server with two tools, allowed without asking:
+
+| Tool | What it does |
+|---|---|
+| `team_info` | Shows the group, the session's own role, and each teammate with its role and whether it is working or idle. |
+| `send_message` | Sends a message to a teammate by role (like "Build"), or to "all". |
+
+How delivery works:
+
+- A message is typed into the teammate's session as a prompt, and only once that session is **Idle**. It is never typed into a question the session is asking you.
+- If the teammate is not running, the message waits until it is reopened.
+- A message arrives starting with `[Team message from <role> ...]`, so Claude knows where it came from.
+- **Messages** shows everything the sessions sent each other.
+
+### The 20 message limit
+
+After 20 messages in a row between sessions with nobody typing, the group pauses. Waiting messages stay queued. Click **Let them continue** to resume. Typing into any session of the group starts the count over. This stops two sessions from keeping each other busy forever.
+
+### Pass reply
+
+**Pass reply ▸** on a pane sends that session's last answer to another session in the group by hand, as if you had pasted it there.
+
+### Connect
+
+Sessions started before version 1.5.8, or while messages were turned off, have no team tools. Their pane shows **Connect**, which restarts the session with the tools (same conversation). It is available once the session is **Idle**.
+
+### Turning messages off
+
+**Settings**, **Groups**, **Sessions in a group can message each other**. Turning it off affects sessions started from then on.
+
+## When sessions end or reopen
+
+A session that ends or is reopened keeps its place in the group. Messages addressed to its role still find it.

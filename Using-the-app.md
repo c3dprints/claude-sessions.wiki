@@ -1,0 +1,68 @@
+# Using the app
+
+## The sidebar
+
+From top to bottom:
+
+- **All sessions**: the main page (open, recently closed and history). The round arrow next to it checks for updates.
+- **Context and usage**, **Skills** and **Wiki**: see [[Context and usage]], [[Skills]] and [[Wiki view]].
+- **Projects**: each project with how many of its sessions are open, working or waiting. **+** makes a new one. See [[Projects]].
+- **Groups**: sessions that sit side by side and can message each other. **+** makes a new one. See [[Groups]].
+- **In this app**: sessions running in the app's [[Built-in terminals]]. Click one to switch to it.
+- **In Windows Terminal** (or **In Terminal** on a Mac): sessions running outside the app. Click one to jump to its tab.
+- **+ New session** (bottom left): start Claude in a recent folder or a project folder.
+- **Settings** (gear, bottom left) and your version number. See [[Settings]].
+
+On a phone-sized screen the sidebar is a drawer that opens from the menu button.
+
+## Statuses
+
+Every open session shows one of these, with how long it has been in that state:
+
+| Status | Meaning |
+|---|---|
+| **Working** | Claude is busy. |
+| **Needs you** | A permission prompt or question is waiting for you. |
+| **Idle** | Claude is done and waiting for your next prompt. |
+| **Ended** | A session in the app has stopped. You can reopen it from the ended bar. |
+
+The app reads Claude Code's own files every 3 seconds, so a change shows up within a few seconds.
+
+## All sessions
+
+### Open now
+
+One card per open session, with its status, title, folder, project, the last prompt and how full its context window is. Buttons:
+
+- **Open**: for a session in the app, switch to its terminal.
+- **Go to tab**: for a session in Windows Terminal (or Terminal), bring that tab to the front.
+- **Move here**: end the session in Windows Terminal and continue the same conversation inside the app. It only works while the session is **Idle**, so no running work or open prompt is cut off.
+- **Rename**: give the session your own name. It is stored in the app only; Claude Code itself is not changed. Clear the name to go back to Claude's title.
+
+### Recently closed
+
+When a session's process goes away (you closed the tab, the window, or it crashed), it shows up here for 7 days. A banner at the top also shows anything closed in the last 15 minutes, with **Reopen here** and **Dismiss**.
+
+- **Reopen**: resume it in the app, in the same folder (`claude --resume <id>`).
+- **Terminal**: resume it in Windows Terminal (or Terminal) instead.
+- **✕**: remove it from the list.
+
+A session counts as closed when its process ends. Running `/clear` or `/resume` inside a tab does not count, because the tab is still open.
+
+### History
+
+The last 14 days of sessions, newest first, with a search box for titles, prompts and folders. Every row has **Reopen** and **Terminal**, like Recently closed.
+
+Sessions you put in a project stay on that project's page however old they are. See [[Projects]].
+
+## Right-click
+
+Right-click (or long-press on a phone) any session for more actions. See [[Right-click menu]].
+
+## Drag and drop
+
+Drag a session card, a History row or a sidebar session onto a project in the sidebar to put it in that project.
+
+## Starting a new session
+
+Click **+ New session** at the bottom left and pick a folder. The list holds folders of recent sessions and the folders of your projects. A project's page also has a **+ New session in ...** button for each of its folders.

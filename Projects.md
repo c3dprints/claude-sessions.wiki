@@ -1,0 +1,39 @@
+# Projects
+
+A project groups sessions that belong together, like projects in the Claude desktop app. A project has a **name**, a **color** and up to 10 **folders**.
+
+## Making a project
+
+Click **+** next to **Projects** in the sidebar. Give it a name, pick a color and add its folders (full paths). Click **Save**.
+
+To change or delete a project, open its page and click **Edit project**. Deleting a project does not touch its sessions.
+
+## How sessions join a project
+
+- **By folder**: a session that runs in one of the project's folders (or a folder inside it) joins the project by itself. If two projects match, the one with the deeper folder wins.
+- **By hand**: a choice you make by hand always beats the folder match. You can:
+  - click the chip on a session card (**+ Add to project** when it has none),
+  - drag a session card, History row or sidebar session onto the project in the sidebar,
+  - use **Move to project ▸** in the [[Right-click menu]],
+  - use **Add sessions…** on the project's page (see below).
+- **No project** keeps a session out of every project, even if its folder matches one.
+- **Go by folder** clears your choice, so the folder decides again.
+
+## The project page
+
+Click a project in the sidebar to see:
+
+- its open, recently closed and past sessions,
+- a **+ New session in ...** button for each folder,
+- its groups, and **+ New group** (see [[Groups]]),
+- **Add sessions…** and **Edit project**.
+
+Sessions you put in a project by hand stay on its page however old they are, not just for the 14 days History shows.
+
+## Add sessions…
+
+Opens a searchable list of every session there is: open now, recently closed, and every older one Claude Code still has a transcript for. Tick as many as you like (or **Tick all shown**) and click **Add**. Sessions that were in another project move over.
+
+## Sidebar counts
+
+Each project in the sidebar shows how many of its sessions are open, working or waiting for you.

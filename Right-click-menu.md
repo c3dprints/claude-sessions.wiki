@@ -1,0 +1,41 @@
+# Right-click menu
+
+*New in 1.5.10.*
+
+Right-click any session to see what you can do with it. On a phone, long-press instead. The menu works on:
+
+- a session in the sidebar,
+- a session card under **Open now**,
+- a row under **Recently closed** or **History**.
+
+## Options
+
+| Option | What it does |
+|---|---|
+| **Open** / **Go to tab** / **Reopen** | Open shows a session that runs in the app. Go to tab brings a Windows Terminal (or Terminal) tab to the front. Reopen resumes a closed or past session. |
+| **Rename** | Give the session your own name. Claude Code itself is not changed. |
+| **Move to project ▸** | Pick a project, **No project** (keep it out of every project), **Go by folder** (let its folder decide again), or **New project…** |
+| **Pause** | See below. |
+| **End session** | Stops the session. The app asks once more first. |
+| **Hide** | Takes the session off the sidebar and lists. It keeps running. |
+| **Archive** | Files the session away. See below. |
+
+## Pause and Continue
+
+**Pause** shows only for a busy session running in the app. It presses Esc in that session, so Claude stops what it is doing. The session stays open.
+
+While a session is paused, the same menu shows **Continue**, which types "continue" into the session so Claude picks up where it left off.
+
+If the session is in a [[group|Groups]], messages from its teammates wait while it is paused.
+
+## Hide and Archive
+
+**Hide** is for a session you want out of the way while it keeps working. **Archive** is for a session you are done with:
+
+- If the session is still running, Archive ends it first (after asking).
+- Archived sessions are kept however old they are, so they do not drop out after 14 days like History.
+
+Both hidden and archived sessions are listed under **Archived and hidden** at the bottom of **All sessions**. From there:
+
+- **Unhide** puts a hidden session back on the sidebar and lists.
+- **Unarchive** puts an archived session back.
