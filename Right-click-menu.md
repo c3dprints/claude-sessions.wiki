@@ -17,6 +17,7 @@ Right-click any session to see what you can do with it. On a phone, long-press i
 | **Move to project ▸** | Pick a project, **No project** (keep it out of every project), **Go by folder** (let its folder decide again), or **New project…** |
 | **Pause** | See below. |
 | **End session** | Stops the session. The app asks once more first. |
+| **Remove from this list** | Only under **In this app**. Takes an ended entry (for example a blank **New session**) off the list. On a running one it reads **End and remove from this list**, asks once more, then ends it and removes it. **Remove all ended** clears every ended entry at once. A session Claude had started stays under **Recently closed**. |
 | **Hide** | Takes the session off the sidebar and lists. It keeps running. |
 | **Archive** | Files the session away. See below. |
 

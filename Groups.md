@@ -1,13 +1,13 @@
 # Groups
 
-A group puts up to 6 sessions side by side in one window, and lets them message each other. For example, one session researches while another builds.
+A group puts up to 9 sessions side by side in one window, and lets them message each other. For example, one session researches while another builds.
 
 ## Making a group
 
 Click **+** next to **Groups** in the sidebar (or **+ New group** on a project's page).
 
 - **Group name**, and an optional **Project**.
-- **Sessions**: add up to 6. Each one gets a **role** (like Research or Build). The role is the name the others use to reach it, so two sessions in one group can not share a role.
+- **Sessions**: add up to 9. Each one gets a **role** (like Research or Build). The role is the name the others use to reach it, so two sessions in one group can not share a role.
 - For each session, start a new one in a project or recent folder, or take a session that already runs in the app.
 
 A session is in one group at a time. Adding it to a new group takes it out of the old one.
@@ -16,12 +16,13 @@ A session is in one group at a time. Adding it to a new group takes it out of th
 
 A group opens all its sessions in one window:
 
-- **Side by side**, **Stacked** or **Grid**.
-- Drag a pane's title bar onto another pane to swap them.
-- Drag the gap between two panes to resize them.
+- **Side by side** or **Stacked**: drag the gap between two panes to resize them.
+- **Grid**: rows and columns, up to 3 by 3. Pick **2**, **3** or **4 across**, and drag any line between columns or rows to resize them. If the last row is short, its last pane fills the rest of it.
+- **Free**: drag a pane by its title bar to put it anywhere, and resize it from any edge or corner. Panes snap to each other and to the edges, and the pane you touch comes to the front. **Tidy** puts them all back in a neat grid.
+- In every layout except Free, drag a pane's title bar onto another pane to swap them.
 - **⤢** opens one session full size.
 
-The layout is saved. On a phone a group is a list with an **Open** button for each session.
+The layout, the grid lines and where each pane sits in Free are all saved. On a phone a group is a list with an **Open** button for each session.
 
 ## Messages between sessions
 
