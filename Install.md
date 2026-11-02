@@ -1,5 +1,28 @@
 # Install
 
+## Quickest: the setup exe (Windows)
+
+1. Download **[ClaudeSessionsSetup.exe](https://github.com/c3dprints/claude-sessions/releases/latest/download/ClaudeSessionsSetup.exe)** from the [latest release](https://github.com/c3dprints/claude-sessions/releases/latest).
+2. Double-click it. It is not code signed, so Windows may say **Windows protected your PC**: click **More info**, then **Run anyway**.
+3. If Node.js or Git is missing, it offers to install them with winget (press Enter for yes). If Claude Code is missing, it tells you where to get it.
+4. It runs the same install script described below, puts a **Claude Sessions** shortcut on your Desktop and opens the app.
+
+Run it again at any time to repair the install. You do not need it for updates; the app updates itself.
+
+## One line instead
+
+Windows PowerShell (needs Node.js 18+ and Git):
+
+```powershell
+irm https://raw.githubusercontent.com/c3dprints/claude-sessions/main/scripts/install.ps1 | iex
+```
+
+macOS Terminal (needs Node.js 18+ and `xcode-select --install`):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/c3dprints/claude-sessions/main/scripts/install-mac.sh | bash
+```
+
 ## What you need
 
 - **Node.js 18 or newer** (`node --version` to check).
@@ -11,7 +34,7 @@
 
 ## Windows
 
-Download or clone the repo once, then run from its folder:
+From a clone of the repo, the install script is:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\install.ps1
