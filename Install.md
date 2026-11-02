@@ -1,6 +1,6 @@
 # Install
 
-## Quickest: the setup exe (Windows)
+## Quickest on Windows: the setup exe
 
 1. Download **[ClaudeSessionsSetup.exe](https://github.com/c3dprints/claude-sessions/releases/latest/download/ClaudeSessionsSetup.exe)** from the [latest release](https://github.com/c3dprints/claude-sessions/releases/latest).
 2. Double-click it. It is not code signed, so Windows may say **Windows protected your PC**: click **More info**, then **Run anyway**.
@@ -8,6 +8,13 @@
 4. It runs the same install script described below, puts a **Claude Sessions** shortcut on your Desktop and opens the app.
 
 Run it again at any time to repair the install. You do not need it for updates; the app updates itself.
+
+## Quickest on a Mac: the setup zip
+
+1. Download **[ClaudeSessionsSetup-mac.zip](https://github.com/c3dprints/claude-sessions/releases/latest/download/ClaudeSessionsSetup-mac.zip)** and open it. You get **Install Claude Sessions.command**.
+2. Double-click it. It is not signed by Apple, so macOS says it cannot verify it. Click **Done**, open **System Settings**, **Privacy & Security**, scroll down, click **Open Anyway** next to the message about it, and confirm. Or skip all that: in Terminal, run `bash ~/Downloads/"Install Claude Sessions.command"`.
+3. It opens in Terminal. If the Xcode command line tools are missing, it starts their installer and waits. If Node.js is missing, it installs it with Homebrew when you have it, otherwise it downloads the official installer from nodejs.org and opens it. If Claude Code is missing, it tells you where to get it.
+4. It runs the same install script described below, builds **Claude Sessions.app** into the Applications folder in your home folder, and opens it.
 
 ## One line instead
 
