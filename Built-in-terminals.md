@@ -54,6 +54,10 @@ The app saves the image in its data folder, under `images`, and pastes its path 
 
 Pick a terminal look under **Settings**, **Terminal**. See [[Settings]].
 
+## The trust question
+
+Claude Code asks once per folder whether you trust it (and every time in your home folder, which it never remembers). Turn on **Trust the folder by itself** in [[Settings]] to have the app answer Yes for sessions it starts.
+
 ## First use
 
 The first time you start a session in the app, it compiles a small bridge program that connects Claude Code to the terminal:

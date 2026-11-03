@@ -14,6 +14,10 @@ Installing restarts only the dashboard. Sessions in the app keep running. See [[
 
 Use the app from your phone over Tailscale. Off until you turn it on. See [[Phone access]].
 
+## New chats
+
+**Trust the folder by itself** (off by default): when Claude Code asks whether you trust the folder of a session the app starts ("Quick safety check"), the app answers **Yes, I trust this folder** for you, so you go straight to the chat. It reads the screen and moves the pointer to Yes before pressing Enter, because newer Claude Code versions put **No, exit** first. Trusting a folder lets that folder's own Claude settings, hooks and MCP servers run, so leave it off if you open folders you did not make.
+
 ## Groups
 
 **Sessions in a group can message each other**: gives sessions you start in the app the `team_info` and `send_message` tools. Turning it off affects sessions started from then on. See [[Groups]].
