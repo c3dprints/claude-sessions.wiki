@@ -4,7 +4,7 @@ Claude Code can run right inside the app. The full Claude Code interface works t
 
 ## Getting a session into the app
 
-- **+ New session** (bottom left) or **+ New session in ...** on a project page.
+- **+ New session** (bottom left) or **+ New chat in ...** on a project page (that chat joins the project).
 - **Reopen** on a Recently closed or History row, or **Reopen here** on the banner.
 - **Move here** on a session that runs in Windows Terminal (or Terminal). It ends the session there and resumes the same conversation in the app. It only works while the session is **Idle**.
 
@@ -25,19 +25,30 @@ The terminal bar has **End session**, which asks you to confirm first. You can a
 | Keys | What happens |
 |---|---|
 | Ctrl+C | Copies when text is selected. Otherwise it goes to Claude (interrupt). |
-| Ctrl+V | Pastes text. With an image on the clipboard it sends Alt+V, so Claude Code reads the image itself. |
+| Ctrl+V | Pastes text. An image on the clipboard is added to the prompt (see Images below). |
 
 ### macOS
 
 | Keys | What happens |
 |---|---|
 | Cmd+C | Copies. |
-| Cmd+V | Pastes text. With an image on the clipboard it sends Ctrl+V, the key Claude Code reads images on in macOS. |
+| Cmd+V | Pastes text. An image on the clipboard is added to the prompt (see Images below). |
 | Ctrl+C | Always goes to Claude. |
 
 ### Phones
 
 On a small screen a row of keys sits above the keyboard: Esc, Tab, Shift+Tab, the four arrows, Enter and Ctrl+C. Swipe up or down in a terminal to scroll Claude's chat. See [[Phone access]].
+
+## Images
+
+Add an image to the prompt in any of these ways:
+
+- paste it (Ctrl+V, or Cmd+V on a Mac),
+- drop image files on the terminal,
+- click **+ Image** above the terminal and pick files (on a phone this opens the photo picker or camera),
+- right-click a session in the app and pick **Add image…** (handy in a group).
+
+The app saves the image in its data folder, under `images`, and pastes its path into the prompt. Claude Code shows it as `[Image #1]` and sends it with your next message. PNG, JPEG, GIF and WebP up to 15 MB are accepted. Images are deleted after 30 days.
 
 ## Colors and text size
 

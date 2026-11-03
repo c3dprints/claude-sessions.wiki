@@ -13,6 +13,7 @@ Right-click any session to see what you can do with it. On a phone, long-press i
 | Option | What it does |
 |---|---|
 | **Open** / **Go to tab** / **Reopen** | Open shows a session that runs in the app. Go to tab brings a Windows Terminal (or Terminal) tab to the front. Reopen resumes a closed or past session. |
+| **Add image…** | Only for sessions in the app. Pick image files to add to its prompt. See [[Built-in terminals]]. |
 | **Rename** | Give the session your own name. Claude Code itself is not changed. |
 | **Move to project ▸** | Pick a project, **No project** (keep it out of every project), **Go by folder** (let its folder decide again), or **New project…** |
 | **Pause** | See below. |

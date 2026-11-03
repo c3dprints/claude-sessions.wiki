@@ -24,7 +24,7 @@ To change or delete a project, open its page and click **Edit project**. Deletin
 Click a project in the sidebar to see:
 
 - its open, recently closed and past sessions,
-- a **+ New session in ...** button for each folder,
+- a **+ New chat in ...** button for each folder, and **+ New chat in another folder…** for any recent folder. A chat started from these joins the project by itself as soon as Claude gives it a session id, even when its folder belongs to another project or to none,
 - its groups, and **+ New group** (see [[Groups]]),
 - **Add sessions…** and **Edit project**.
 
