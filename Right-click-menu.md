@@ -30,6 +30,18 @@ While a session is paused, the same menu shows **Continue**, which types "contin
 
 If the session is in a [[group|Groups]], messages from its teammates wait while it is paused.
 
+## Groups
+
+Right-click a group in the sidebar, or a group chip on a project page, for:
+
+| Item | What it does |
+|---|---|
+| **Open** | Opens the group. |
+| **Edit group…** | Opens the group editor (name, sessions, roles). |
+| **Remove group** | Asks for a second click, then removes the group. Its chats keep running and stay in your lists; only the group is gone. |
+
+A session that is in a group also has **Remove group "<name>"** at the bottom of its own menu, which does the same.
+
 ## Hide and Archive
 
 **Hide** is for a session you want out of the way while it keeps working. **Archive** is for a session you are done with:
