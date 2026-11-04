@@ -21,6 +21,7 @@ Close the window. Then stop the two background Node processes, the dashboard (`s
 
 - `%LOCALAPPDATA%\ClaudeSessions` (the app, its data and the compiled bridge)
 - The **Claude Sessions** shortcut on your Desktop
+- The **Claude Sessions** shortcut in `%APPDATA%\Microsoft\Windows\Start Menu\Programs` (and unpin it from the taskbar)
 - If you skipped step 1: the **Claude Sessions** shortcut in `%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup`
 
 ### macOS

@@ -77,3 +77,7 @@ The first time, macOS asks to let Claude Sessions control Terminal (or iTerm2). 
 | "too many tries; wait a minute" | Wait a minute and try again. |
 | Set up HTTPS fails | HTTPS certificates may be off for your tailnet. Settings shows a link to switch them on, then press **Set up HTTPS** again. |
 | Phone access stopped right after an update | The app retries by itself after a couple of seconds. |
+
+## The pinned taskbar button shows the Edge or Chrome icon
+
+That pin was made before version 1.5.18, or while the browser had its own app ID on the window. Right-click it and pick **Unpin from taskbar**. Then open the app and either right-click its own taskbar button and pick **Pin to taskbar**, or right-click **Claude Sessions** in the Start menu and pick **Pin to taskbar**. The app keeps that Start menu shortcut, with its own icon and app ID, so the new pin keeps the right icon.
