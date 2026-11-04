@@ -40,7 +40,10 @@ Right-click a group in the sidebar, or a group chip on a project page, for:
 | **Edit group…** | Opens the group editor (name, sessions, roles). |
 | **Remove group** | Asks for a second click, then removes the group. Its chats keep running and stay in your lists; only the group is gone. |
 
-A session that is in a group also has **Remove group "<name>"** at the bottom of its own menu, which does the same.
+A session that is in a group (right-click its pane or its sidebar entry) also has, at the bottom of its menu:
+
+- **Take out of "<name>"**: only this chat leaves the group. It keeps running and opens on its own; the rest of the group keeps its layout and pane sizes. A group left with nobody in it goes too.
+- **Remove group "<name>"**: removes the whole group, as above.
 
 ## Hide and Archive
 
