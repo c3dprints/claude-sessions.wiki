@@ -43,12 +43,18 @@ On a small screen a row of keys sits above the keyboard: Esc, Tab, Shift+Tab, th
 
 Add an image to the prompt in any of these ways:
 
-- paste it (Ctrl+V, or Cmd+V on a Mac),
+- paste it (Ctrl+V, or Cmd+V on a Mac); this works even when the terminal does not have the focus, as long as you are not typing in a text box,
 - drop image files on the terminal,
 - click **+ Image** above the terminal and pick files (on a phone this opens the photo picker or camera),
 - right-click a session in the app and pick **Add image…** (handy in a group).
 
 The app saves the image in its data folder, under `images`, and pastes its path into the prompt. Claude Code shows it as `[Image #1]` and sends it with your next message. PNG, JPEG, GIF and WebP up to 15 MB are accepted. Images are deleted after 30 days.
+
+Some screenshot tools put the picture on the clipboard in a form the browser cannot read, and an image file copied in Explorer is not a picture either. When a paste brings neither a picture nor text, the app reads the PC's own clipboard and adds what it finds there. This is not offered from a phone.
+
+## Opening file locations
+
+File and folder paths Claude prints are links: hover one to underline it and click to open its folder in Explorer (Finder on a Mac), with the file picked out. Full paths (`C:\...`, `~\...`, spaces included) work, and so do paths relative to the session's folder, like `lib/x.js`. Only paths that exist on this computer become links. A session's folder shown on its card, in History, in a group pane or in the terminal's top bar opens the same way when clicked. On a phone this is off, since it opens on the PC.
 
 ## Colors and text size
 
