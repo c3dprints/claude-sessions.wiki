@@ -4,8 +4,8 @@ Open **Settings** with the gear at the bottom left of the sidebar.
 
 ## Updates
 
-- Your version, **Check now**, and **Install and restart** when an update is ready.
-- **Install updates automatically**: install new versions by themselves.
+- Your version, **Check now**, and **What's new, then install** when an update is ready.
+- **Install updates by themselves while the app is closed**: with no window open, new versions install on their own. With the app open it always asks first.
 - **Start with Windows** (on a Mac: **Start at login**): starts the server in the background when you sign in, with no window, so closed sessions are caught even when the app is not open. On Windows this is a shortcut in your Startup folder; on a Mac it is a LaunchAgent.
 
 Installing restarts only the dashboard. Sessions in the app keep running. See [[Updates]].
