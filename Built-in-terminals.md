@@ -1,6 +1,6 @@
 # Built-in terminals
 
-Claude Code can run right inside the app. The full Claude Code interface works there, with colors, scrolling, copy and paste.
+Claude Code can run right inside the app. The full Claude Code interface works there, with colors, scrolling, copy and paste. Copying a selection (Ctrl+C with text selected, Cmd+C on a Mac) gives plain text with the padding spaces at line ends and the shared indent removed, so it pastes cleanly.
 
 ## Getting a session into the app
 
