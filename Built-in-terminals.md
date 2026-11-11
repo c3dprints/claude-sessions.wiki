@@ -18,6 +18,8 @@ Sessions in the app run in a separate background process, the session host. Clos
 
 The terminal bar has **End session**, which asks you to confirm first. You can also end a session from the [[Right-click menu]]. When a session ends, a bar shows **Reopen** and **Close**.
 
+**Close out** (next to End session) types `/closeout` into the session, so Claude can save its decisions, tasks and answers before you close it. It needs a `closeout` skill in your Claude Code skills folder, and works only while Claude is idle. The bar shows **Closing out…**, then **Report ready** with **End session** and **Keep it**, so you can read the report first.
+
 ## Keys
 
 ### Windows
