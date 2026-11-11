@@ -13,6 +13,8 @@ From top to bottom:
 - **+ New session** (bottom left): start Claude in a recent folder or a project folder.
 - **Settings** (gear, bottom left) and your version number. See [[Settings]].
 
+To get more room for terminals and chats, click the fold button at the bottom of the sidebar, next to Settings. The sidebar shrinks to a narrow rail: the views keep their icons, and sessions, projects and groups show as letter badges. A session's ring is its status color; a project or group's is its own color. Hover a badge to see its name and state. **+** still starts a new session. Click the same button to unfold it; the app remembers the choice.
+
 On a phone-sized screen the sidebar is a drawer that opens from the menu button.
 
 ## Statuses
