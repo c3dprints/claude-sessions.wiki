@@ -25,14 +25,14 @@ Use the app from your phone over Tailscale. Off until you turn it on. See [[Phon
 
 ## Appearance
 
-**App theme**: **System** (follows your computer), **Dark** or **Light**.
+**App theme**: **System** (follows your computer), **Dark**, **Light**, or the cyberpunk looks **Night City** (neon yellow) and **Netrunner** (neon cyan). With either cyberpunk look, a **Scanlines** switch turns the scanline effect on or off for that screen.
 
 ## Terminal
 
 The look of every terminal in the app. Changes apply right away, with a live sample.
 
 - **7 own looks**: Claude Sessions, Midnight, Graphite, Forest, Plum, Ember and Paper.
-- **15 popular themes**, each with its full 16-color palette: Dracula, Nord, Tokyo Night, Catppuccin Mocha, Gruvbox Dark, One Half Dark, Solarized Dark, Rose Pine, Kanagawa, Everforest, GitHub Dark, and the light ones GitHub Light, Catppuccin Latte, Solarized Light and Rose Pine Dawn.
+- **17 popular themes**, each with its full 16-color palette: Night City, Netrunner, Dracula, Nord, Tokyo Night, Catppuccin Mocha, Gruvbox Dark, One Half Dark, Solarized Dark, Rose Pine, Kanagawa, Everforest, GitHub Dark, and the light ones GitHub Light, Catppuccin Latte, Solarized Light and Rose Pine Dawn.
 - **Your own colors**: background, text and cursor.
 - **Text size**.
 - **Reset to default** undoes your changes.
