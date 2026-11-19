@@ -7,6 +7,7 @@ From top to bottom:
 - **All sessions**: the main page (open, recently closed and history). The round arrow next to it checks for updates.
 - **Context and usage**, **Skills** and **Wiki**: see [[Context and usage]], [[Skills]] and [[Wiki view]].
 - **Projects**: each project with how many of its sessions are open, working or waiting. **+** makes a new one. See [[Projects]].
+- **Side by side**: 2, 3 or 4 panes at once. Each pane has a dropdown at the top: pick a session running in the app, one in Windows Terminal (it moves into the app), a closed one (it reopens in that pane), or a new chat in one of your folders. The bar at the top sets how many panes and the layout (side by side, stacked, or a grid two across). A conversation can only be in one pane at a time, and your picks are remembered on that screen. Unlike a group, these sessions do not message each other.
 - **Groups**: sessions that sit side by side and can message each other. **+** makes a new one. See [[Groups]].
 - **In this app**: sessions running in the app's [[Built-in terminals]]. Click one to switch to it.
 - **In Windows Terminal** (or **In Terminal** on a Mac): sessions running outside the app. Click one to jump to its tab.
