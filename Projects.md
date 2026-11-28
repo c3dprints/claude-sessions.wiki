@@ -26,9 +26,17 @@ Click a project in the sidebar to see:
 - its open, recently closed and past sessions,
 - a **+ New chat in ...** button for each folder, and for each folder its sessions ran in (so a project with no folders set can still start chats), **+ New chat in a folder inside…** to walk down into the folders inside those and pick **Start a chat here**, and **+ New chat in another folder…** for any recent folder. A chat started from these joins the project by itself as soon as Claude gives it a session id, even when its folder belongs to another project or to none,
 - its groups, and **+ New group** (see [[Groups]]),
-- **Add sessions…** and **Edit project**.
+- **Add sessions…**, **Guidelines** and **Edit project**.
 
 Sessions you put in a project by hand stay on its page however old they are, not just for the 14 days History shows.
+
+## Guidelines
+
+**Guidelines** on the project page is where you tell Claude what the project is and how to work in it: what it is for, how you like things done, what to avoid. It is saved as **CLAUDE.md** in the project folder. Claude Code reads that file at the start of every chat in that folder and the folders inside it, whether the chat runs in this app or anywhere else. Chats that are already open pick it up the next time they start.
+
+- A project with more than one folder shows a **Folder** picker; each folder has its own CLAUDE.md.
+- If the folder already has a CLAUDE.md (or only a .claudeCLAUDE.md), that file opens as it is and its line endings are kept.
+- If the file changed since you opened it (Claude edits CLAUDE.md too), Save stops and tells you, so nothing is overwritten. Close and open Guidelines again to see the new text.
 
 ## Add sessions…
 
