@@ -40,6 +40,15 @@ Phone access is off by default. When you turn it on (see [[Phone access]]):
 - Turning phone access on or off, making codes, removing devices and HTTPS all work **only on the computer**, never from a phone.
 - Requests that come in through Tailscale Serve (the HTTPS address) are treated as phone requests, with the same tailnet and pairing rules. They never get the trust a request from the computer itself gets.
 
+## Phone notifications
+
+Only if you turn them on, on a phone (see [[Settings]], Notifications):
+
+- The PC sends each notification to the phone's own push service (Google for Android, Apple for iPhone, Mozilla for Firefox). That is the only thing in the app that leaves your computer besides updates.
+- What is sent: "Chat finished" or "Chat needs you" and the chat's name. It is encrypted for that phone (RFC 8291), so the push service carries it but cannot read it.
+- The PC sends only to those push services, over HTTPS, and only to subscriptions made by a paired phone. Forgetting a phone deletes its subscription.
+- The signing key (VAPID) is made on this computer and kept in push.json in the data folder.
+
 ## Updates
 
 - The app installs only release tags named `vX.Y.Z`.

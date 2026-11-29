@@ -19,6 +19,17 @@ Use the app from your phone over Tailscale. Off until you turn it on. See [[Phon
 
 **Trust the folder by itself** (off by default): when Claude Code asks whether you trust the folder of a session the app starts ("Quick safety check"), the app answers **Yes, I trust this folder** for you, so you go straight to the chat. It reads the screen and moves the pointer to Yes before pressing Enter, because newer Claude Code versions put **No, exit** first. Trusting a folder lets that folder's own Claude settings, hooks and MCP servers run, so leave it off if you open folders you did not make.
 
+## Notifications
+
+Get told when a chat finishes, or when it needs you (a question or a permission). Each kind has its own switch.
+
+- **This computer**: click **Turn on** and allow notifications. They pop up while the app window is open, and as Windows notifications (macOS on a Mac) when it is closed. A chat you are looking at does not pop up.
+- **A phone**: open Settings on the phone and click **Turn on** there. Notifications then arrive even with the app closed, as long as the PC is on and the phone is on Tailscale. Tapping one opens that chat.
+  - Phones only allow notifications over **HTTPS**, so set up HTTPS under Phone access on the PC first and open the https:// address on the phone.
+  - On an iPhone, add the app to the Home Screen (Share, Add to Home Screen) and turn notifications on from there.
+- **Send a test** sends one to this computer and every phone that is on.
+- See [[Security]] for what a phone notification sends and where.
+
 ## Quick keys
 
 A quick key is a key combination that types a command into the chat you are in. **Ctrl+S** types /shop to start with.
