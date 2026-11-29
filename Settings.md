@@ -19,6 +19,16 @@ Use the app from your phone over Tailscale. Off until you turn it on. See [[Phon
 
 **Trust the folder by itself** (off by default): when Claude Code asks whether you trust the folder of a session the app starts ("Quick safety check"), the app answers **Yes, I trust this folder** for you, so you go straight to the chat. It reads the screen and moves the pointer to Yes before pressing Enter, because newer Claude Code versions put **No, exit** first. Trusting a folder lets that folder's own Claude settings, hooks and MCP servers run, so leave it off if you open folders you did not make.
 
+## Quick keys
+
+A quick key is a key combination that types a command into the chat you are in. **Ctrl+S** types /shop to start with.
+
+- To add one, click the key box and press the keys: Ctrl, Alt or Cmd with a letter or digit, or F1 to F12. Then write what it types and click **Add**.
+- Tick **Enter** to send it straight away. Leave it off to type more (like what to shop for) before you press Enter.
+- ✕ removes one. Adding a key that already exists replaces it.
+- A quick key replaces what that key did in Claude Code. Ctrl+C and Ctrl+V stay copy and paste. Keys the browser keeps for itself (like Ctrl+W, Ctrl+T and Ctrl+N) do not work as quick keys.
+- They work in every chat in the app, including Side by side and groups. On a phone they show as buttons above the keyboard.
+
 ## Memory
 
 Every open chat keeps its own Claude Code running, often 250 to 500 MB of memory each (more when it has started MCP servers or shells), even while it waits for you. Each chat card shows its memory, and the top bar shows the total.
