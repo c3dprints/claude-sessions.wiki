@@ -19,6 +19,14 @@ Use the app from your phone over Tailscale. Off until you turn it on. See [[Phon
 
 **Trust the folder by itself** (off by default): when Claude Code asks whether you trust the folder of a session the app starts ("Quick safety check"), the app answers **Yes, I trust this folder** for you, so you go straight to the chat. It reads the screen and moves the pointer to Yes before pressing Enter, because newer Claude Code versions put **No, exit** first. Trusting a folder lets that folder's own Claude settings, hooks and MCP servers run, so leave it off if you open folders you did not make.
 
+## Memory
+
+Every open chat keeps its own Claude Code running, often 250 to 500 MB of memory each (more when it has started MCP servers or shells), even while it waits for you. Each chat card shows its memory, and the top bar shows the total.
+
+- **Put idle chats to sleep**: Never (the default), or after 15 minutes, 30 minutes, 1, 2, 4 or 8 hours idle. A sleeping chat is ended to free its memory, but the conversation is kept. It waits under **Recently closed** marked asleep, and **Wake** picks it up where you left off.
+- Only chats running in the app and sitting idle are put to sleep. Chats that are working or asking you something, chats in a group (a teammate may message them) and chats in Windows Terminal are left alone.
+- **Sleep** on an idle chat card, or **Sleep all idle chats now** here, does it by hand.
+
 ## Groups
 
 **Sessions in a group can message each other**: gives sessions you start in the app the `team_info` and `send_message` tools. Turning it off affects sessions started from then on. See [[Groups]].
