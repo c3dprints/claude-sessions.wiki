@@ -15,6 +15,7 @@ It is free and open source under the MIT license. It runs on your own computer, 
 - **Watch your plan usage and context** (5-hour and weekly limits, and how full each context window is). See [[Context and usage]].
 - **Browse your skills and commands** with their token cost. See [[Skills]].
 - **Read your notes** and Claude's auto memory in a searchable wiki view. See [[Wiki view]].
+- **Search every chat** from the box at the top right, and **find every web page your chats made** under Pages. See [[Pages and search]].
 - **Pick themes and terminal colors**, turn on automatic updates and start with Windows. See [[Settings]].
 - **Use it from your phone** over Tailscale, after pairing once with a code. See [[Phone access]].
 
