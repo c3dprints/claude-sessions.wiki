@@ -4,7 +4,7 @@ The installed app is a git clone that sits on a release tag (like `v1.5.9`). A r
 
 ## How the app finds updates
 
-- About 30 seconds after it starts, and then every 6 hours, the app fetches tags from GitHub.
+- About 30 seconds after it starts, and then every hour, the app fetches tags from GitHub.
 - The round arrow icon next to **All sessions** checks right away. It spins while checking and shows a dot when an update is ready (click it to install) or when the last check failed.
 - **Settings**, **Updates** shows your version and has **Check now**.
 
@@ -13,7 +13,7 @@ The installed app is a git clone that sits on a release tag (like `v1.5.9`). A r
 - When a newer tag exists, the app opens an **Update ready** window listing what is new and fixed in every version since yours (taken from the CHANGELOG).
 - **OK, install** installs it. A progress bar follows the install and the restart, and the page reloads by itself once the new version answers. If it does not finish, the window says why and offers **Try again**.
 - **Later** asks again after 6 hours. The dot on the update icon (next to All sessions) opens the window any time.
-- Turn on **Install updates by themselves while the app is closed** in Settings to have an update found while no window is open install on its own. The next time you open the app, a window shows what changed.
+- Turn on **Install updates by themselves and restart the app** in Settings to skip the question. A new version installs and the app restarts on its own, even with a window open: the window shows the progress bar, then reloads and shows what changed. Phones reload to the new version too. Sessions keep running through the restart.
 
 Installing checks out the new tag and restarts **only the dashboard**. Sessions running in the app live in a separate session host and keep running. The window reconnects by itself.
 

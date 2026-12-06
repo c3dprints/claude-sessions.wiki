@@ -6,7 +6,7 @@ Open **Settings** with the gear at the bottom left of the sidebar.
 
 - **Share this app**: a ready-to-send message with the Windows and Mac download links and the GitHub page. **Copy message** and **Copy link** copy plain text, so it pastes cleanly into a text, email or chat; **Share…** opens the system share sheet. Whoever installs it runs their own copy with their own Claude Code.
 - Your version, **Check now**, and **What's new, then install** when an update is ready.
-- **Install updates by themselves while the app is closed**: with no window open, new versions install on their own. With the app open it always asks first.
+- **Install updates by themselves and restart the app**: new versions install without asking, the app restarts, and open windows (phones too) reload to the new version. Sessions keep running. Off, the app asks first with **OK, install** or **Later**.
 - **Start with Windows** (on a Mac: **Start at login**): starts the server in the background when you sign in, with no window, so closed sessions are caught even when the app is not open. On Windows this is a shortcut in your Startup folder; on a Mac it is a LaunchAgent.
 
 Installing restarts only the dashboard. Sessions in the app keep running. See [[Updates]].
