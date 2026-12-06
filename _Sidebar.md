@@ -14,6 +14,7 @@
 - [[Context and usage]]
 - [[Skills]]
 - [[Wiki view]]
+- [[Images]]
 - [[Pages and search]]
 - [[Settings]]
 - [[Phone access]]

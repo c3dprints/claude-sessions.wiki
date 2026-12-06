@@ -43,6 +43,7 @@ Phones only offer **Install app** over HTTPS. **Set up HTTPS** in Settings turns
 - The sidebar is a drawer behind the menu button.
 - The header is one row: menu, name and the plan meter.
 - Terminals get a key row above the keyboard: Esc, Tab, Shift+Tab, the four arrows, Enter and Ctrl+C.
+- **＋ Image** at the start of the key row opens the photo picker to add one or more photos to the prompt (see [[Images]]).
 - Swipe up or down in a terminal to scroll Claude's chat.
 - Long-press a session for the [[Right-click menu]].
 - A group shows as a list with an **Open** button per session.

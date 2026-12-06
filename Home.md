@@ -27,6 +27,7 @@ It is free and open source under the MIT license. It runs on your own computer, 
 
 ## More pages
 
+- [[Images]]: upload pictures into a chat, from the PC or your phone
 - [[Updates]] and [[Uninstall]]
 - [[Security]]: what the app allows and what it refuses
 - [[How it works]]: session files, the session host and the data folder
