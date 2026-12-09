@@ -6,7 +6,14 @@ A project groups sessions that belong together, like projects in the Claude desk
 
 Click **+** next to **Projects** in the sidebar. Give it a name, pick a color and add its folders (full paths). Click **Save**.
 
-To change or delete a project, open its page and click **Edit project**. Deleting a project does not touch its sessions.
+To rename or delete a project, right-click it in the sidebar (long-press on a phone):
+
+- **Open** shows its page.
+- **Rename…** turns the menu into a name box. Type the new name and press Enter (Esc cancels).
+- **Edit project…** changes the name, color and folders.
+- **Delete project** asks for a second click. Deleting a project does not touch its sessions; they keep running and stay in your lists.
+
+You can also open its page and click **Edit project**.
 
 ## How sessions join a project
 

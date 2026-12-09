@@ -45,6 +45,10 @@ A session that is in a group (right-click its pane or its sidebar entry) also ha
 - **Take out of "<name>"**: only this chat leaves the group. It keeps running and opens on its own; the rest of the group keeps its layout and pane sizes. A group left with nobody in it goes too.
 - **Remove group "<name>"**: removes the whole group, as above.
 
+## On a project
+
+Right-click a project in the sidebar for **Open**, **Rename…** (type the new name in the menu and press Enter), **Edit project…** and **Delete project** (click twice; its sessions are untouched). See [[Projects]].
+
 ## Hide and Archive
 
 **Hide** is for a session you want out of the way while it keeps working. **Archive** is for a session you are done with:
