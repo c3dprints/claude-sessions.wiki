@@ -69,3 +69,7 @@ Drag a session card, a History row or a sidebar session onto a project in the si
 ## Starting a new session
 
 Click **+ New session** at the bottom left and pick a folder. The list holds folders of recent sessions and the folders of your projects. A project's page also has a **+ New session in ...** button for each of its folders.
+
+## Folding Projects and Groups
+
+Click **Projects** or **Groups** in the sidebar to fold that list into one line, so there is less to scroll. Folded, the heading still says how many there are and how many need you. Click it again to open it. The app remembers which ones are folded.
