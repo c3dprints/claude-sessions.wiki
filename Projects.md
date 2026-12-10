@@ -15,6 +15,18 @@ To rename or delete a project, right-click it in the sidebar (long-press on a ph
 
 You can also open its page and click **Edit project**.
 
+## Keeping chats apart
+
+Chats for different projects often run in the same folder (your home folder), so they share its CLAUDE.md and memory notes and can drift into each other's work. With **Keep each chat to its project** on in Settings (it is on by default), a chat started or reopened in the app for a project is told which project it is for:
+
+- It works only on that project.
+- If you ask it for something that belongs to another project, for example a MakerQ change in the Pulse chat, it says so and asks you to take it to that project's chat. It does it there only if you then say plainly to.
+- It still reads other projects' files when a question is about how they connect.
+
+A project that holds your whole home folder (a catch-all) is left alone. Chats already open get this the next time they are reopened.
+
+Give each project its own folder too (**Edit project**): **+ New chat** in that project then starts in its folder, so the chat has that folder's own CLAUDE.md and memory instead of sharing your home folder's.
+
 ## How sessions join a project
 
 - **By folder**: a session that runs in one of the project's folders (or a folder inside it) joins the project by itself. If two projects match, the one with the deeper folder wins.
