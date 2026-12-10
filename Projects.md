@@ -15,6 +15,18 @@ To rename or delete a project, right-click it in the sidebar (long-press on a ph
 
 You can also open its page and click **Edit project**.
 
+## Apps board
+
+The top of **All sessions** has a card for each project you are building (a project that covers your whole home folder is left off). Each card shows:
+
+- **Status**: Working now, Needs you, **Active** (worked on in the last 30 days) or **Quiet** (nothing for 30 days).
+- Its version (from package.json, or a tag like v1.74), how many updates (git commits in its folders) it had in 30 days, and on how many of those days it was worked on.
+- A strip with one block per day for the last 30 days, filled on days with a commit or a message in one of its chats.
+- **Last update**: the newest commit's message.
+- Its latest chats, each with the last thing Claude said, so you can see where each one stands. Click one to go to it, or to reopen it if it is closed. Chats with no message from you (background runs) are left out.
+
+Click the app's name for its project page. The arrow beside **Apps** folds the board away. Give a project its folder (**Edit project**) so its updates are counted; a project with no git folder is judged only by its chats.
+
 ## Keeping chats apart
 
 Chats for different projects often run in the same folder (your home folder), so they share its CLAUDE.md and memory notes and can drift into each other's work. With **Keep each chat to its project** on in Settings (it is on by default), a chat started or reopened in the app for a project is told which project it is for:
