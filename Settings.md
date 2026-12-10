@@ -44,7 +44,7 @@ A quick key is a key combination that types a command into the chat you are in. 
 
 Every open chat keeps its own Claude Code running, often 250 to 500 MB of memory each (more when it has started MCP servers or shells), even while it waits for you. Each chat card shows its memory. The **RAM** meter at the top shows how much of the computer's memory is in use: the chats' part in the accent color, with their total beside it. It turns yellow at 75% and red at 90%, and clicking it opens these settings.
 
-- **Put idle chats to sleep**: Never (the default), or after 15 minutes, 30 minutes, 1, 2, 4 or 8 hours idle. A sleeping chat is ended to free its memory, but the conversation is kept. It waits under **Recently closed** marked asleep, and **Wake** picks it up where you left off.
+- **Put idle chats to sleep**: Never (the default), or after 15 minutes, 30 minutes, 1, 2, 4 or 8 hours idle. A sleeping chat is ended to free its memory, but the conversation is kept. It waits under **Recently closed** marked asleep, and **Wake** picks it up where you left off. To keep a chat awake, right-click it and pick **📌 Pin (never sleeps)**.
 - Only chats running in the app and sitting idle are put to sleep. Chats that are working or asking you something, chats in a group (a teammate may message them) and chats in Windows Terminal are left alone.
 - **Sleep** on an idle chat card, or **Sleep all idle chats now** here, does it by hand.
 
