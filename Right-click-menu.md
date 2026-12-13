@@ -8,8 +8,6 @@ Right-click any session to see what you can do with it. On a phone, long-press i
 - a session card under **Open now**,
 - a row under **Recently closed** or **History**.
 
-- **🔗 Link to chat…**: links this chat with another one so they can message each other. See [[Groups]].
-
 ## Options
 
 | Option | What it does |
@@ -17,6 +15,7 @@ Right-click any session to see what you can do with it. On a phone, long-press i
 | **Open** / **Go to tab** / **Reopen** | Open shows a session that runs in the app. Go to tab brings a Windows Terminal (or Terminal) tab to the front. Reopen resumes a closed or past session. |
 | **Add image…** | Only for sessions in the app. Pick image files to add to its prompt. See [[Built-in terminals]]. |
 | **Rename** | Give the session your own name. Claude Code itself is not changed. |
+| **🔗 Link to chat… ▸** | Links it with another chat so the two can message each other. Type a few letters of the other chat's name and click it. A closed chat is reopened. You can also type `/link <chat name>` in a chat. See [[Groups]]. |
 | **📌 Pin (never sleeps)** / **Unpin** | A pinned chat is never put to sleep: **Put idle chats to sleep** and **Sleep all idle chats now** skip it. It shows 📌 in the sidebar. You can still end it yourself. |
 | **Move to project ▸** | Pick a project, **No project** (keep it out of every project), **Go by folder** (let its folder decide again), or **New project…** |
 | **Pause** | See below. |
