@@ -8,6 +8,8 @@ Right-click any session to see what you can do with it. On a phone, long-press i
 - a session card under **Open now**,
 - a row under **Recently closed** or **History**.
 
+- **🔗 Link to chat…**: links this chat with another one so they can message each other. See [[Groups]].
+
 ## Options
 
 | Option | What it does |

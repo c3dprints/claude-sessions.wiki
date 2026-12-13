@@ -12,6 +12,17 @@ Click **+** next to **Groups** in the sidebar (or **+ New group** on a project's
 
 A session is in one group at a time. Adding it to a new group takes it out of the old one.
 
+## Linking two chats
+
+The quick way to put two chats together, so they can message each other:
+
+- **Right-click** a chat and pick **🔗 Link to chat…**. Type a few letters of the other chat's name and click it (Enter picks the first one).
+- Or type **`/link <chat name>`** in a chat, for example `/link makerq quotes`. Claude Code asks you once before the chat links itself. If several chats match, Claude lists them and asks which one.
+
+Linking makes a group named after both chats. If one of them is already in a group, the other joins that group instead. A closed or sleeping chat is reopened, and chats in a group do not go to sleep. To unlink, right-click a chat and pick **Take out of** the group.
+
+`/link` comes with the app: it is copied into `~/.claude/skills/link` when the app starts. If you change that copy, the app leaves your version alone.
+
 ## Layouts
 
 A group opens all its sessions in one window:
