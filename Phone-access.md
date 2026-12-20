@@ -44,7 +44,7 @@ Phones only offer **Install app** over HTTPS. **Set up HTTPS** in Settings turns
 - The header is one row: menu, name and the plan meter.
 - **Message box** under the chat: type there and press **Send** (or the keyboard's send key). Typing goes through it because phone keyboards typing straight into a terminal double letters, so tapping the terminal does not open the keyboard. **Send** with the box empty presses Enter, for picking an option.
 - While the keyboard is up the chat keeps its size and slides up so the prompt stays in view. Only turning the phone resizes it, because each resize makes Claude Code redraw and repeat its text.
-- **Tap a web link** to open it. In the Portals app, outside sites open in Chrome and your PC's own pages open inside Portals (Back returns to the chat). A `localhost` link points at the PC.
+- **Tap a web link** to open it. In the Portals app (1.4.10 and later) every link opens in Chrome and Portals stays on the chat. Older Portals versions open outside sites in Chrome and your PC's own pages inside Portals. A `localhost` link points at the PC.
 - Terminals get a key row above the keyboard: Esc, Tab, Shift+Tab, the four arrows, Enter and Ctrl+C.
 - **＋ Image** at the start of the key row opens the photo picker to add one or more photos to the prompt (see [[Images]]).
 - Swipe up or down in a terminal to scroll Claude's chat.
