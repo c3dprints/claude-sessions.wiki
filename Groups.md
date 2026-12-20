@@ -23,6 +23,10 @@ Linking makes a group named after both chats. If one of them is already in a gro
 
 `/link` comes with the app: it is copied into `~/.claude/skills/link` when the app starts. If you change that copy, the app leaves your version alone.
 
+## Handing work to another chat
+
+When a chat finds work that belongs to another app, type **`/handoff`** (or `/handoff pocketz: open every link in Chrome`). The chat looks up the chat that works on that app with its **find_chat** tool, by name, project, folder and what the chats wrote. Then it links to that chat and sends it the task as a full prompt, and the answer comes back the same way. If it is not sure which chat, it shows the best three and asks you. It does not do the work itself.
+
 ## Layouts
 
 A group opens all its sessions in one window:
