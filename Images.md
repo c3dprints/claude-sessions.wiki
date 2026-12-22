@@ -34,3 +34,13 @@ The Pocketz app needs version **1.3.0** or newer. Older versions ignored the pic
 - **Nothing happens when you tap the button in an Android app:** the app's web view must handle file pickers. Update Pocketz to 1.3.0 or newer.
 - **"Not added: … (this browser cannot read that kind of image)":** the phone's browser cannot read that photo format. In the phone's camera settings, choose "Most compatible" or JPEG, or share a screenshot of the photo instead.
 - **An image fails because the chat closed:** reopen the chat and add the image again.
+
+## 3D models (.stl, .3mf)
+
+New in 1.5.52. Drop .stl or .3mf files on a chat, or pick them with **Upload image** (on the PC or the phone), to have Claude review them:
+
+- The file is saved on the PC under its own name with the date in front, in the app's `models` folder, and its path is typed into the prompt. Add what you want checked (fit on the bed, wall thickness, holes, whether it is watertight) and send.
+- A toast shows the upload as it goes. Models up to 300 MB are taken.
+- The app checks the bytes really are an STL (binary or text) or a 3MF before keeping the file.
+- Like images, models are deleted after 30 days.
+
