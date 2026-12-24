@@ -16,6 +16,7 @@
 - [[Wiki view]]
 - [[Images]]
 - [[Pages and search]]
+- [[PDF builder]]
 - [[Settings]]
 - [[Phone access]]
 
