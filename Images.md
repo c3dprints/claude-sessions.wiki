@@ -44,3 +44,11 @@ New in 1.5.52. Drop .stl or .3mf files on a chat, or pick them with **Upload ima
 - The app checks the bytes really are an STL (binary or text) or a 3MF before keeping the file.
 - Like images, models are deleted after 30 days.
 
+
+## PDFs
+
+New in 1.5.53. Drop a PDF on a chat, or pick one with **Upload image** (on the PC or the phone), and Claude can read it:
+
+- The file is saved on the PC under its own name with the date in front, in the app's `documents` folder, and its path is typed into the prompt. Say what to look for (a summary, a dimension, a spec to check a model against) and send.
+- PDFs up to 300 MB are taken. The app checks the file really is a PDF before keeping it.
+- Like images and models, PDFs are deleted after 30 days.
