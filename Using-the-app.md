@@ -66,6 +66,8 @@ Right-click (or long-press on a phone) any session for more actions. See [[Right
 
 Drag a session card, a History row or a sidebar session onto a project in the sidebar to put it in that project.
 
+**Put the sidebar chats in your own order** (new in 1.5.55): drag a chat up or down its list, **In this app** or **In Windows Terminal**. A line shows where it will land. On the phone, use **Move to top of list**, **Move up** and **Move down** in the chat's right-click (long-press) menu. The order is saved on the PC, so the phone shows the same order. New chats join at the bottom of their list until you move them.
+
 ## Starting a new session
 
 Click **+ New session** at the bottom left and pick a folder. The list holds folders of recent sessions and the folders of your projects. A project's page also has a **+ New session in ...** button for each of its folders.

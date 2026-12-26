@@ -17,6 +17,7 @@ Right-click any session to see what you can do with it. On a phone, long-press i
 | **Rename** | Give the session your own name. Claude Code itself is not changed. |
 | **🔗 Link to chat… ▸** | Links it with another chat so the two can message each other. Type a few letters of the other chat's name and click it. A closed chat is reopened. You can also type `/link <chat name>` in a chat. See [[Groups]]. |
 | **📌 Pin (never sleeps)** / **Unpin** | A pinned chat is never put to sleep: **Put idle chats to sleep** and **Sleep all idle chats now** skip it. It shows 📌 in the sidebar. You can still end it yourself. |
+| **Move to top of list** / **Move up** / **Move down** | Only on chats in the sidebar. Moves the chat within its sidebar list, the same as dragging it. Handy on the phone, where you can't drag. |
 | **Move to project ▸** | Pick a project, **No project** (keep it out of every project), **Go by folder** (let its folder decide again), or **New project…** |
 | **Pause** | See below. |
 | **End session** | Stops the session. The app asks once more first. |
